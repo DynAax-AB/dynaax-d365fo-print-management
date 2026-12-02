@@ -1,0 +1,7 @@
+Environment,Company,Module,DocumentType,Level,Account,OriginalOrCopy,ReportFormat,Destination,Copies,FooterText,Stop,ConditionOrder,ConditionSummary
+TEST,USMF,Accounts receivable,Customer invoice,Module,,Original,SalesInvoice.Report_Contoso,Screen,1,Thank you for your business,No,,
+TEST,USMF,Accounts receivable,Customer invoice,Module,,Copy,SalesInvoice.Report_Contoso,Archive,1,,No,,
+TEST,USMF,Accounts receivable,Sales order confirmation,Module,,Original,SalesConfirm.Report_Contoso,Screen,1,,No,,
+TEST,USMF,Accounts receivable,Sales order packing slip,Module,,Original,SalesPackingSlip.Report,Screen,1,,No,,
+TEST,USMF,Accounts receivable,Customer invoice,Account,US-001,Original,SalesInvoice.Report_Contoso,Email,1,,No,1,Sales origin = EDI
+TEST,DEMF,Accounts receivable,Customer invoice,Module,,Original,SalesInvoice.Report_Contoso,Screen,1,Vielen Dank,No,,

@@ -1,0 +1,14 @@
+{
+  "name": "d365fo-print-management",
+  "description": "Free AI help for Dynamics 365 F&O Print management: why did the document print like that?",
+  "owner": {
+    "name": "Nurlin Aberra"
+  },
+  "plugins": [
+    {
+      "name": "d365fo-print-management",
+      "source": "./",
+      "description": "Resolves which Print management setting won, level by level, and flags overrides, Stop records, unreachable conditions and risky test destinations."
+    }
+  ]
+}

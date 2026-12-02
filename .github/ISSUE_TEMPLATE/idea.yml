@@ -1,0 +1,22 @@
+name: Idea or missing check
+description: A Print management problem the skill should explain or flag, but doesn't.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do people ask?
+      description: Two or three real examples of the question, in the words key users use. For example "why did the packing slip print twice?"
+    validations:
+      required: true
+  - type: textarea
+    id: cause
+    attributes:
+      label: What was the cause in the end?
+      description: The setup that explained it, for example a conditional setting in the wrong order.
+  - type: input
+    id: document
+    attributes:
+      label: Document
+      placeholder: "Customer invoice, purchase order, packing slip..."

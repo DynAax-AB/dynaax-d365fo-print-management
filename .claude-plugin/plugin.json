@@ -1,0 +1,10 @@
+{
+  "name": "d365fo-print-management",
+  "description": "An AI skill for Dynamics 365 Finance and Supply Chain Management that explains why a document printed or was emailed with the wrong report format, destination, number of copies or footer, from an export of the Print management setup.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nurlin Aberra"
+  },
+  "license": "MIT",
+  "keywords": ["dynamics-365", "finance-and-operations", "d365fo", "print-management", "functional"]
+}
